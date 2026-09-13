@@ -17,7 +17,8 @@
         "foregroundImage": "./assets/images/logo-blackbg.png"
       },
       "predictiveBackGestureEnabled": false,
-      "versionCode": 3
+      "versionCode": 3,
+      "enableProguardInReleaseBuilds": true
     },
     "web": {
       "output": "static",
