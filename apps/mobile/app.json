@@ -17,8 +17,7 @@
         "foregroundImage": "./assets/images/logo-blackbg.png"
       },
       "predictiveBackGestureEnabled": false,
-      "versionCode": 3,
-      "enableProguardInReleaseBuilds": true
+      "versionCode": 3
     },
     "web": {
       "output": "static",
@@ -127,7 +126,16 @@
         }
       ],
       "expo-sharing",
-      "expo-quick-actions"
+      "expo-quick-actions",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": false,
